@@ -1,0 +1,192 @@
+[
+  {
+    "_id": 1,
+    "name": "Saif Shamil",
+    "email": "saifshamil141@gmail.com",
+    "phone": "+1-202-555-0101",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=256&h=256&q=80",
+    "role": "Customer",
+    "status": "Active",
+    "totalOrders": 1,
+    "totalSpent": 89.97,
+    "lastOrderDate": "2026-10-16",
+    "shippingAddress": {
+      "line1": "5D Surjani",
+      "city": "Karachi",
+      "state": "Sindh",
+      "postalCode": "71500",
+      "country": "Pakistan"
+    }
+  },
+  {
+    "_id": 2,
+    "name": "Ahsan Malik",
+    "email": "customer2@example.com",
+    "phone": "+1-202-555-0102",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=256&h=256&q=80",
+    "role": "Customer",
+    "status": "Active",
+    "totalOrders": 1,
+    "totalSpent": 29.99,
+    "lastOrderDate": "2026-10-17",
+    "shippingAddress": {
+      "line1": "Block A",
+      "city": "Lahore",
+      "state": "Punjab",
+      "postalCode": "54000",
+      "country": "Pakistan"
+    }
+  },
+  {
+    "_id": 3,
+    "name": "Zainab Khan",
+    "email": "customer3@example.com",
+    "phone": "+1-202-555-0103",
+    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=256&h=256&q=80",
+    "role": "Customer",
+    "status": "Active",
+    "totalOrders": 1,
+    "totalSpent": 31.0,
+    "lastOrderDate": "2026-10-18",
+    "shippingAddress": {
+      "line1": "Street 12",
+      "city": "Islamabad",
+      "state": "Islamabad Capital Territory",
+      "postalCode": "44000",
+      "country": "Pakistan"
+    }
+  },
+  {
+    "_id": 4,
+    "name": "Hamza Ali",
+    "email": "customer4@example.com",
+    "phone": "+1-202-555-0104",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=256&h=256&q=80",
+    "role": "Customer",
+    "status": "Active",
+    "totalOrders": 1,
+    "totalSpent": 75.0,
+    "lastOrderDate": "2026-10-19",
+    "shippingAddress": {
+      "line1": "House 25, Block C",
+      "city": "Karachi",
+      "state": "Sindh",
+      "postalCode": "75290",
+      "country": "Pakistan"
+    }
+  },
+  {
+    "_id": 5,
+    "name": "Ayesha Siddiqui",
+    "email": "customer5@example.com",
+    "phone": "+1-202-555-0105",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=256&h=256&q=80",
+    "role": "Customer",
+    "status": "Active",
+    "totalOrders": 1,
+    "totalSpent": 36.0,
+    "lastOrderDate": "2026-10-20",
+    "shippingAddress": {
+      "line1": "Apartment 8",
+      "city": "Peshawar",
+      "state": "Khyber Pakhtunkhwa",
+      "postalCode": "25000",
+      "country": "Pakistan"
+    }
+  },
+  {
+    "_id": 6,
+    "name": "Omar Farooq",
+    "email": "customer6@example.com",
+    "phone": "+1-202-555-0106",
+    "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=256&h=256&q=80",
+    "role": "Customer",
+    "status": "Active",
+    "totalOrders": 1,
+    "totalSpent": 120.0,
+    "lastOrderDate": "2026-10-21",
+    "shippingAddress": {
+      "line1": "Plot 14",
+      "city": "Quetta",
+      "state": "Balochistan",
+      "postalCode": "87300",
+      "country": "Pakistan"
+    }
+  },
+  {
+    "_id": 7,
+    "name": "Mahnoor Shah",
+    "email": "customer7@example.com",
+    "phone": "+1-202-555-0107",
+    "image": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=256&h=256&q=80",
+    "role": "Customer",
+    "status": "Active",
+    "totalOrders": 1,
+    "totalSpent": 49.0,
+    "lastOrderDate": "2026-10-22",
+    "shippingAddress": {
+      "line1": "Unit 3, Block D",
+      "city": "Multan",
+      "state": "Punjab",
+      "postalCode": "60000",
+      "country": "Pakistan"
+    }
+  },
+  {
+    "_id": 8,
+    "name": "Bilal Ahmed",
+    "email": "customer8@example.com",
+    "phone": "+1-202-555-0108",
+    "image": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=256&h=256&q=80",
+    "role": "Customer",
+    "status": "Active",
+    "totalOrders": 1,
+    "totalSpent": 42.75,
+    "lastOrderDate": "2026-10-23",
+    "shippingAddress": {
+      "line1": "Street 5, House 9",
+      "city": "Faisalabad",
+      "state": "Punjab",
+      "postalCode": "38000",
+      "country": "Pakistan"
+    }
+  },
+  {
+    "_id": 9,
+    "name": "Sana Iqbal",
+    "email": "customer9@example.com",
+    "phone": "+1-202-555-0109",
+    "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=256&h=256&q=80",
+    "role": "Customer",
+    "status": "Active",
+    "totalOrders": 1,
+    "totalSpent": 36.5,
+    "lastOrderDate": "2026-10-24",
+    "shippingAddress": {
+      "line1": "Block F, House 31",
+      "city": "Hyderabad",
+      "state": "Sindh",
+      "postalCode": "71000",
+      "country": "Pakistan"
+    }
+  },
+  {
+    "_id": 10,
+    "name": "Usman Tariq",
+    "email": "customer10@example.com",
+    "phone": "+1-202-555-0110",
+    "image": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=256&h=256&q=80",
+    "role": "Customer",
+    "status": "Active",
+    "totalOrders": 1,
+    "totalSpent": 64.99,
+    "lastOrderDate": "2026-10-25",
+    "shippingAddress": {
+      "line1": "Apartment 12B",
+      "city": "Sialkot",
+      "state": "Punjab",
+      "postalCode": "51310",
+      "country": "Pakistan"
+    }
+  }
+]

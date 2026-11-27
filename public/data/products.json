@@ -1,0 +1,101 @@
+[
+  {
+    "_id": 101,
+    "name": "Classic Red Sneakers",
+    "category": "Footwear",
+    "description": "Comfortable everyday sneakers with a bold red finish.",
+    "price": 19.99,
+    "stock": 24,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "_id": 102,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "description": "Over-ear headphones for music and calls.",
+    "price": 49.99,
+    "stock": 18,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "_id": 103,
+    "name": "Everyday Backpack",
+    "category": "Accessories",
+    "description": "A lightweight backpack with room for daily essentials.",
+    "price": 29.99,
+    "stock": 32,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "_id": 104,
+    "name": "Ceramic Coffee Mug",
+    "category": "Home",
+    "description": "A simple ceramic mug for coffee, tea, and more.",
+    "price": 15.5,
+    "stock": 40,
+    "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "_id": 105,
+    "name": "Minimalist Wristwatch",
+    "category": "Accessories",
+    "description": "A clean, versatile watch for everyday wear.",
+    "price": 75,
+    "stock": 12,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "_id": 106,
+    "name": "Notebook Set",
+    "category": "Stationery",
+    "description": "A set of notebooks for notes, plans, and sketches.",
+    "price": 12,
+    "stock": 50,
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "_id": 107,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "description": "A portable speaker for clear sound at home or on the go.",
+    "price": 120,
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "_id": 108,
+    "name": "Insulated Water Bottle",
+    "category": "Lifestyle",
+    "description": "A reusable bottle designed to keep drinks at temperature.",
+    "price": 24.5,
+    "stock": 28,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "_id": 109,
+    "name": "Classic Sunglasses",
+    "category": "Accessories",
+    "description": "Everyday sunglasses with a timeless frame.",
+    "price": 42.75,
+    "stock": 16,
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "_id": 110,
+    "name": "Leather Wallet",
+    "category": "Accessories",
+    "description": "A compact wallet with space for cards and cash.",
+    "price": 18.25,
+    "stock": 22,
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "_id": 111,
+    "name": "Modern Desk Lamp",
+    "category": "Home",
+    "description": "A contemporary lamp for a desk or bedside table.",
+    "price": 64.99,
+    "stock": 14,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80"
+  }
+]

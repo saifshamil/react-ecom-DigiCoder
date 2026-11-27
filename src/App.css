@@ -1,7 +1,18 @@
 @import "tailwindcss";
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+.navlink {
+  color: #111827;
+  text-decoration: none;
+  transition: background-color 150ms ease, color 150ms ease;
 }
+
+.navlink:hover {
+  background-color: #60a5fa;
+  color: #ffffff;
+}
+
+.navlink.active {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+

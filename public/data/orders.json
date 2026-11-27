@@ -1,0 +1,217 @@
+[
+    {
+        "_id" : 1,
+        "customer_Email" : "saifshamil141@gmail.com",
+        "customer_Address" : {
+            "sector/block" : "5D Surjani",
+            "city" : "khi",
+            "state" : "sindh",
+            "postalCode" : "71500",
+            "country" : "pak"
+        },
+        "orederDate" : "2026-10-16",
+        "status" : "shipped",
+        "items" : [
+            {
+                "products" : 101,
+                "quantity" : 2,
+                "price" : 19.99
+            },
+            {
+               "products" : 102,
+                "quantity" : 1,
+                "price" : 49.99   
+            }
+        ],
+        "totalAmount" : 89.97
+    },
+    {
+        "_id" : 2,
+        "customer_Email" : "customer2@example.com",
+        "customer_Address" : {
+            "sector/block" : "Block A",
+            "city" : "Lahore",
+            "state" : "Punjab",
+            "postalCode" : "54000",
+            "country" : "Pakistan"
+        },
+        "orederDate" : "2026-10-17",
+        "status" : "processing",
+        "items" : [
+            {
+                "products" : 103,
+                "quantity" : 1,
+                "price" : 29.99
+            }
+        ],
+        "totalAmount" : 29.99
+    },
+    {
+        "_id" : 3,
+        "customer_Email" : "customer3@example.com",
+        "customer_Address" : {
+            "sector/block" : "Street 12",
+            "city" : "Islamabad",
+            "state" : "Islamabad Capital Territory",
+            "postalCode" : "44000",
+            "country" : "Pakistan"
+        },
+        "orederDate" : "2026-10-18",
+        "status" : "shipped",
+        "items" : [
+            {
+                "products" : 104,
+                "quantity" : 2,
+                "price" : 15.50
+            }
+        ],
+        "totalAmount" : 31.00
+    },
+    {
+        "_id" : 4,
+        "customer_Email" : "customer4@example.com",
+        "customer_Address" : {
+            "sector/block" : "House 25, Block C",
+            "city" : "Karachi",
+            "state" : "Sindh",
+            "postalCode" : "75290",
+            "country" : "Pakistan"
+        },
+        "orederDate" : "2026-10-19",
+        "status" : "delivered",
+        "items" : [
+            {
+                "products" : 105,
+                "quantity" : 1,
+                "price" : 75.00
+            }
+        ],
+        "totalAmount" : 75.00
+    },
+    {
+        "_id" : 5,
+        "customer_Email" : "customer5@example.com",
+        "customer_Address" : {
+            "sector/block" : "Apartment 8",
+            "city" : "Peshawar",
+            "state" : "Khyber Pakhtunkhwa",
+            "postalCode" : "25000",
+            "country" : "Pakistan"
+        },
+        "orederDate" : "2026-10-20",
+        "status" : "pending",
+        "items" : [
+            {
+                "products" : 106,
+                "quantity" : 3,
+                "price" : 12.00
+            }
+        ],
+        "totalAmount" : 36.00
+    },
+    {
+        "_id" : 6,
+        "customer_Email" : "customer6@example.com",
+        "customer_Address" : {
+            "sector/block" : "Plot 14",
+            "city" : "Quetta",
+            "state" : "Balochistan",
+            "postalCode" : "87300",
+            "country" : "Pakistan"
+        },
+        "orederDate" : "2026-10-21",
+        "status" : "shipped",
+        "items" : [
+            {
+                "products" : 107,
+                "quantity" : 1,
+                "price" : 120.00
+            }
+        ],
+        "totalAmount" : 120.00
+    },
+    {
+        "_id" : 7,
+        "customer_Email" : "customer7@example.com",
+        "customer_Address" : {
+            "sector/block" : "Unit 3, Block D",
+            "city" : "Multan",
+            "state" : "Punjab",
+            "postalCode" : "60000",
+            "country" : "Pakistan"
+        },
+        "orederDate" : "2026-10-22",
+        "status" : "delivered",
+        "items" : [
+            {
+                "products" : 108,
+                "quantity" : 2,
+                "price" : 24.50
+            }
+        ],
+        "totalAmount" : 49.00
+    },
+    {
+        "_id" : 8,
+        "customer_Email" : "customer8@example.com",
+        "customer_Address" : {
+            "sector/block" : "Street 5, House 9",
+            "city" : "Faisalabad",
+            "state" : "Punjab",
+            "postalCode" : "38000",
+            "country" : "Pakistan"
+        },
+        "orederDate" : "2026-10-23",
+        "status" : "processing",
+        "items" : [
+            {
+                "products" : 109,
+                "quantity" : 1,
+                "price" : 42.75
+            }
+        ],
+        "totalAmount" : 42.75
+    },
+    {
+        "_id" : 9,
+        "customer_Email" : "customer9@example.com",
+        "customer_Address" : {
+            "sector/block" : "Block F, House 31",
+            "city" : "Hyderabad",
+            "state" : "Sindh",
+            "postalCode" : "71000",
+            "country" : "Pakistan"
+        },
+        "orederDate" : "2026-10-24",
+        "status" : "pending",
+        "items" : [
+            {
+                "products" : 110,
+                "quantity" : 2,
+                "price" : 18.25
+            }
+        ],
+        "totalAmount" : 36.50
+    },
+    {
+        "_id" : 10,
+        "customer_Email" : "customer10@example.com",
+        "customer_Address" : {
+            "sector/block" : "Apartment 12B",
+            "city" : "Sialkot",
+            "state" : "Punjab",
+            "postalCode" : "51310",
+            "country" : "Pakistan"
+        },
+        "orederDate" : "2026-10-25",
+        "status" : "shipped",
+        "items" : [
+            {
+                "products" : 111,
+                "quantity" : 1,
+                "price" : 64.99
+            }
+        ],
+        "totalAmount" : 64.99
+    }
+]
